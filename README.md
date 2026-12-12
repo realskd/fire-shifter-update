@@ -1,3 +1,5 @@
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/8c813e8a-240c-485b-9666-e87d28eb36f8" />
+
 # FIRE SHIFTER
 
 FIRE SHIFTER este o aplicație Android creată pentru evidența și organizarea turelor de lucru. Am dezvoltat-o pentru a avea programul, calendarul și notificările într-un singur loc, ușor de accesat de pe telefon.
